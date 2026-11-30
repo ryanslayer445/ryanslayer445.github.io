@@ -114,6 +114,13 @@
             font-size: 3rem;
             color: black;
         }
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: darkgreen;
+    padding: 20px;
+}
 
 
 
