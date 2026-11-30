@@ -122,6 +122,16 @@
     padding: 20px;
 }
 
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    color: lightgreen;
+}
+
 
 
     
